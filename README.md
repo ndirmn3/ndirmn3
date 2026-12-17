@@ -27,3 +27,11 @@
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=evantesecond&?color=82d2f0&labelColor=0d3b72&style=for-the-badge" alt="Profile Views" /> </p>
 
 ###
+
+<div align="center">   <img src="https://github-readme-stats.vercel.app/api?username=ndirmn3&show_icons=true&include_all_commits=true&theme=default&hide_border=true" height="165" alt="GitHub Stats" />   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ndirmn3&layout=compact&langs_count=6&theme=default&hide_border=true" height="165" alt="Top Languages" /> </div>
+
+<div align="center">   <img src="https://github-profile-trophy.vercel.app/?username=ndirmn3&theme=flat&no-frame=true&column=6" alt="GitHub Trophies" /> </div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=ndirmn3&color=82d2f0&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+</div>
