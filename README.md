@@ -3,8 +3,8 @@
 ###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ndirmn3&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=default&locale=en&hide_border=false&order=1" height="150" alt="Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ndirmn3&layout=compact&langs_count=6&theme=default&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ndirmn3&theme=default" height="165" alt="Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ndirmn3&theme=default" height="165" alt="Top Languages" />
 </div>
 
 ###
@@ -28,6 +28,7 @@
 
 <h3 align="center">Projects</h3>
 
+- [BlunderTrain](https://github.com/ndirmn3/BlunderTrain) - Chess trainer for spotting blunders, with Stockfish and chess.com game analysis. [Try it](https://blundertrain.pages.dev/)
 - [RustyTI](https://github.com/ndirmn3/RustyTI) - Cross-platform TI-84 Plus CE calculator manager.
 - [Rustclip](https://github.com/ndirmn3/Rustclip) - Windows clipboard manager built with Rust.
 - [Alphabet Dash](https://github.com/ndirmn3/Alphabet-Dash) - Alphabet typing speed game.
